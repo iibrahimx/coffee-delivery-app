@@ -130,7 +130,10 @@ export default function OrderPage() {
 
         {/* FIXED ORDER BUTTON */}
         <View style={styles.footer}>
-          <TouchableOpacity style={styles.orderButton}>
+          <TouchableOpacity
+            style={styles.orderButton}
+            onPress={() => router.push("/tracking")}
+          >
             <Text style={styles.orderButtonText}>Order</Text>
           </TouchableOpacity>
         </View>
