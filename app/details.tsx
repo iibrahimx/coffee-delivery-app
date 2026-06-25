@@ -120,7 +120,10 @@ export default function DetailsPage() {
           <Text style={styles.priceLabel}>Price</Text>
           <Text style={styles.priceValue}>$ {params.price || "4.53"}</Text>
         </View>
-        <TouchableOpacity style={styles.buyButton}>
+        <TouchableOpacity
+          style={styles.buyButton}
+          onPress={() => router.push("/order")}
+        >
           <Text style={styles.buyText}>Buy Now</Text>
         </TouchableOpacity>
       </View>
@@ -131,7 +134,7 @@ export default function DetailsPage() {
 const styles = StyleSheet.create({
   safeArea: {
     flex: 1,
-    backgroundColor: "#FFFFFF",
+    backgroundColor: "#FAF9F9",
     padding: 10,
   },
   header: {
