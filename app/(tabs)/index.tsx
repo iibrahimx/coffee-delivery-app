@@ -1,20 +1,44 @@
+// app/(tabs)/index.tsx
+import HomeHeader from "@/components/HomeHeader";
 import React from "react";
-import { StyleSheet, Text, View } from "react-native";
+import {
+  SafeAreaView,
+  ScrollView,
+  StatusBar,
+  StyleSheet,
+  View,
+} from "react-native";
 
-export default function Dashboard() {
+export default function HomeScreen() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.text}>Dashboard Home</Text>
+    <View style={styles.outerContainer}>
+      <StatusBar barStyle="light-content" backgroundColor="#0C0C0C" />
+
+      <SafeAreaView style={styles.safeArea}>
+        <HomeHeader />
+
+        <ScrollView
+          style={styles.whiteBody}
+          showsVerticalScrollIndicator={false}
+        ></ScrollView>
+      </SafeAreaView>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: {
+  outerContainer: {
     flex: 1,
-    justifyContent: "center",
-    alignItems: "center",
-    backgroundColor: "#0C0C0C",
+    backgroundColor: "#FFFFFF",
   },
-  text: { color: "#FFFFFF", fontSize: 20, fontFamily: "Sora-Bold" },
+  safeArea: {
+    flex: 1,
+    paddingTop: 0,
+  },
+  whiteBody: {
+    flex: 1,
+    backgroundColor: "#FFFFFF",
+    paddingHorizontal: 20,
+    paddingTop: 20,
+  },
 });
