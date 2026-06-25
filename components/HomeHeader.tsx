@@ -1,6 +1,12 @@
 import { Ionicons } from "@expo/vector-icons";
 import React from "react";
-import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import {
+  StyleSheet,
+  Text,
+  TextInput,
+  TouchableOpacity,
+  View,
+} from "react-native";
 
 export default function HomeHeader() {
   return (
@@ -23,7 +29,13 @@ export default function HomeHeader() {
       <View style={styles.searchRow}>
         <View style={styles.searchBar}>
           <Ionicons name="search-outline" size={20} color="#989898" />
-          <Text style={styles.searchPlaceholder}>Search coffee</Text>
+          {/* <Text style={styles.searchPlaceholder}>Search coffee</Text> */}
+          <TextInput
+            style={styles.searchInput}
+            placeholder="Search coffee"
+            placeholderTextColor="#989898"
+            selectionColor="#C67C4E"
+          />
         </View>
         <TouchableOpacity style={styles.filterButton}>
           <Ionicons name="options" size={20} color="#FFFFFF" />
@@ -77,11 +89,13 @@ const styles = StyleSheet.create({
     alignItems: "center",
     paddingHorizontal: 15,
   },
-  searchPlaceholder: {
-    color: "#989898",
+  searchInput: {
+    flex: 1,
+    color: "#FFFFFF",
     fontFamily: "Sora-Regular",
     fontSize: 14,
     marginLeft: 10,
+    padding: 0,
   },
   filterButton: {
     width: 50,
