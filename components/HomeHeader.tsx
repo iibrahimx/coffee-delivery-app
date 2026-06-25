@@ -38,7 +38,7 @@ const styles = StyleSheet.create({
     backgroundColor: "#0C0C0C",
     paddingHorizontal: 20,
     paddingTop: 60,
-    paddingBottom: 30,
+    paddingBottom: 90,
   },
   locationWrapper: {
     marginBottom: 20,
