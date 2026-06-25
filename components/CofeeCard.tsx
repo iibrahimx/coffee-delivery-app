@@ -1,5 +1,6 @@
 import { CoffeeItem } from "@/data/cofeeData";
 import { Ionicons } from "@expo/vector-icons";
+import { router } from "expo-router";
 import React from "react";
 import { Image, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
@@ -9,7 +10,23 @@ interface CoffeeCardProps {
 
 export default function CoffeeCard({ coffee }: CoffeeCardProps) {
   return (
-    <TouchableOpacity style={styles.card}>
+    <TouchableOpacity
+      style={styles.card}
+      onPress={() =>
+        router.push({
+          pathname: "/details",
+          params: {
+            id: coffee.id,
+            name: coffee.name,
+            description: coffee.description,
+            price: coffee.price,
+            rating: coffee.rating,
+            image: JSON.stringify(coffee.image),
+            detailImage: JSON.stringify(coffee.detailImage),
+          },
+        })
+      }
+    >
       <View style={styles.imageWrapper}>
         <Image source={coffee.image} style={styles.coffeeImage} />
         <View style={styles.ratingBadge}>

@@ -6,6 +6,7 @@ export type CoffeeItem = {
   rating: number;
   reviews: number;
   image: any;
+  detailImage: any;
   category: string;
 };
 
@@ -18,6 +19,7 @@ export const coffeeData: CoffeeItem[] = [
     rating: 4.8,
     reviews: 230,
     image: require("../assets/images/coffe-2.png"),
+    detailImage: require("../assets/images/cofee-2-detail.png"),
     category: "All Coffee",
   },
   {
@@ -28,6 +30,7 @@ export const coffeeData: CoffeeItem[] = [
     rating: 4.8,
     reviews: 230,
     image: require("../assets/images/coffe-3.png"),
+    detailImage: require("../assets/images/coffe-3.png"),
     category: "All Coffee",
   },
   {
@@ -38,6 +41,7 @@ export const coffeeData: CoffeeItem[] = [
     rating: 4.9,
     reviews: 150,
     image: require("../assets/images/coffe-4.png"),
+    detailImage: require("../assets/images/coffe-4.png"),
     category: "Macchiato",
   },
 ];
